@@ -25,11 +25,22 @@ from video titles.
 
 ## API
 
+Base URL:
+https://tds-video-moment-finder.onrender.com
+
 Search endpoint:
 
-GET /search?q=<URL-encoded-question>&limit=5
+GET https://tds-video-moment-finder.onrender.com/search?q=<URL-encoded-question>&limit=5
 
-The API base URL must be the public HTTPS URL provided for this skill.
+Use this API to search timestamped English transcripts from official TDS course videos.
+
+The endpoint returns JSON containing:
+
+- `question`: the search query
+- `links`: YouTube video URLs with timestamps
+- `results`: matching transcript segments, titles, and relevance scores
+
+URL-encode the question parameter. Start with the user's question, then try shorter queries or relevant synonyms if the results are weak.
 
 ## Output format
 
