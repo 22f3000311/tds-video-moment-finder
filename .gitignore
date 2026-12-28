@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+
+# Original subtitles are only needed when rebuilding the index
+data/*.vtt
+data/missing_video_urls.txt
+
+# Local backup
+*.bak
